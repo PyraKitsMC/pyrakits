@@ -1,0 +1,39 @@
+{
+  "name": "Pyra Kits",
+  "ip": "pyrakits.net",
+  "port": 25564,
+  "id": "ef21dd99-d423-463a-a7f7-5dd854ab74f5",
+  "description": "Random kits PvP with cart PvP, nethpot, mace PvP and SMP kits. Daily events, quests and a leveling system. New seasons every 3 months!",
+  "news": {
+    "title": "Season 5 is live!",
+    "news": "A fresh season just started. Jump in, level up and climb the leaderboards!"
+  },
+  "availableGames": [
+    {
+      "title": "Random Kits",
+      "subtitle": "Cart PvP, Nethpot, Mace & SMP kits",
+      "description": "Get a random kit and fight. Cart PvP, nethpot, mace and SMP kits, plus daily events, quests and leveling.",
+      "imageTag": "GameRandomKits"
+    }
+  ],
+  "images": [
+    {
+      "id": "96fbdc28-31fc-4d69-8dea-332457950e0c",
+      "tag": "Thumbnail",
+      "type": "Thumbnail",
+      "url": "https://YOUR-HOST/flarial/thumbnail.png"
+    },
+    {
+      "id": "99b71e85-0f3f-4803-b869-d0046db9d1d9",
+      "tag": "Banner",
+      "type": "Screenshot",
+      "url": "https://YOUR-HOST/flarial/banner.png"
+    },
+    {
+      "id": "5fc5d8d9-902a-4d53-b6e3-fc5d6fe685fc",
+      "tag": "GameRandomKits",
+      "type": "Screenshot",
+      "url": "https://YOUR-HOST/flarial/random-kits.png"
+    }
+  ]
+}
