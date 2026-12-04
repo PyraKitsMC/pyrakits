@@ -21,19 +21,19 @@
       "id": "96fbdc28-31fc-4d69-8dea-332457950e0c",
       "tag": "Thumbnail",
       "type": "Thumbnail",
-      "url": "https://YOUR-HOST/flarial/thumbnail.png"
+      "url": "https://pyrakitsmc.github.io/pyrakits/thumbnail.png"
     },
     {
       "id": "99b71e85-0f3f-4803-b869-d0046db9d1d9",
       "tag": "Banner",
       "type": "Screenshot",
-      "url": "https://YOUR-HOST/flarial/banner.png"
+      "url": "https://pyrakitsmc.github.io/pyrakits/banner.png"
     },
     {
       "id": "5fc5d8d9-902a-4d53-b6e3-fc5d6fe685fc",
       "tag": "GameRandomKits",
       "type": "Screenshot",
-      "url": "https://YOUR-HOST/flarial/random-kits.png"
+      "url": "https://pyrakitsmc.github.io/pyrakits/random-kits.png"
     }
   ]
 }
